@@ -107,6 +107,7 @@ You can learn more about Nivelir through our articles and videos.
 ### Screen
 
 - ``Screen``
+- ``IdentifiedScreen``
 - ``ScreenContainer``
 - ``ScreenKey``
 - ``ScreenKeyedContainer``

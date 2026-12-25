@@ -1,12 +1,12 @@
 import UIKit
 import Nivelir
 
-struct ChatScreen: Screen {
+struct ChatScreen: IdentifiedScreen {
 
     let roomID: Int
     let chatID: Int
 
-    var traits: Set<AnyHashable> {
+    var id: [Int] {
         [roomID, chatID]
     }
 

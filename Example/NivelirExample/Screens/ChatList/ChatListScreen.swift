@@ -1,13 +1,13 @@
 import UIKit
 import Nivelir
 
-struct ChatListScreen: Screen {
+struct ChatListScreen: IdentifiedScreen {
 
     let roomID: Int
     let screens: Screens
 
-    var traits: Set<AnyHashable> {
-        [roomID]
+    var id: Int {
+        roomID
     }
 
     func build(navigator: ScreenNavigator) -> UIViewController {

@@ -7,6 +7,12 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0E08FFF830DE8B7100905900 /* ScreenKeyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E08FFF630DE8B7100905900 /* ScreenKeyTests.swift */; };
+		0E08FFF930DE8B7100905900 /* ScreenKeyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E08FFF630DE8B7100905900 /* ScreenKeyTests.swift */; };
+		0E09000130DE8B7100905900 /* IdentifiedScreenTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E09000030DE8B7100905900 /* IdentifiedScreenTests.swift */; };
+		0E09000230DE8B7100905900 /* IdentifiedScreenTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E09000030DE8B7100905900 /* IdentifiedScreenTests.swift */; };
+		0E09000430DE8B7100905900 /* IdentifiedScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E09000330DE8B7100905900 /* IdentifiedScreen.swift */; };
+		0E09000530DE8B7100905900 /* IdentifiedScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E09000330DE8B7100905900 /* IdentifiedScreen.swift */; };
 		8E41C80628AD38B400E3E1B2 /* Documentation.docc in Sources */ = {isa = PBXBuildFile; fileRef = 8E41C80528AD38B400E3E1B2 /* Documentation.docc */; };
 		8E41C80728AD38B400E3E1B2 /* Documentation.docc in Sources */ = {isa = PBXBuildFile; fileRef = 8E41C80528AD38B400E3E1B2 /* Documentation.docc */; };
 		C002FF202B67FE0900D07C8B /* BottomSheetRubberBandEffect.swift in Sources */ = {isa = PBXBuildFile; fileRef = C002FF1F2B67FE0900D07C8B /* BottomSheetRubberBandEffect.swift */; };
@@ -677,6 +683,9 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		0E08FFF630DE8B7100905900 /* ScreenKeyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenKeyTests.swift; sourceTree = "<group>"; };
+		0E09000030DE8B7100905900 /* IdentifiedScreenTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IdentifiedScreenTests.swift; sourceTree = "<group>"; };
+		0E09000330DE8B7100905900 /* IdentifiedScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IdentifiedScreen.swift; sourceTree = "<group>"; };
 		8E41C80528AD38B400E3E1B2 /* Documentation.docc */ = {isa = PBXFileReference; lastKnownFileType = folder.documentationcatalog; path = Documentation.docc; sourceTree = "<group>"; };
 		C0007FFA23CBAAA5005F95E0 /* .swift-version */ = {isa = PBXFileReference; lastKnownFileType = text; path = ".swift-version"; sourceTree = "<group>"; };
 		C002FF1F2B67FE0900D07C8B /* BottomSheetRubberBandEffect.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BottomSheetRubberBandEffect.swift; sourceTree = "<group>"; };
@@ -1078,6 +1087,15 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		0E08FFF730DE8B7100905900 /* Screen */ = {
+			isa = PBXGroup;
+			children = (
+				0E09000030DE8B7100905900 /* IdentifiedScreenTests.swift */,
+				0E08FFF630DE8B7100905900 /* ScreenKeyTests.swift */,
+			);
+			path = Screen;
+			sourceTree = "<group>";
+		};
 		C0115CD02810092D0039BA13 /* Observation */ = {
 			isa = PBXGroup;
 			children = (
@@ -1293,6 +1311,7 @@
 		C057F01B23CB8EEB00C2D895 /* Tests */ = {
 			isa = PBXGroup;
 			children = (
+				0E08FFF730DE8B7100905900 /* Screen */,
 				C0A728C9279ADB36000BFBF9 /* Tools */,
 				C0A01A1523CB8FFC00AC2C3A /* .swiftlint.yml */,
 				C057F01E23CB8EEB00C2D895 /* Info.plist */,
@@ -2079,6 +2098,7 @@
 				C0115CD02810092D0039BA13 /* Observation */,
 				C015F47E265A8360003ECCB0 /* Payload */,
 				C0C3425A26BC4511007A45E9 /* Route */,
+				0E09000330DE8B7100905900 /* IdentifiedScreen.swift */,
 				C0AAD9A825EEC2790087439E /* Screen.swift */,
 				C0F9A45325FD5B5B00DAE060 /* ScreenKey.swift */,
 			);
@@ -2733,6 +2753,7 @@
 				C089D9252A0B1AC300B6400C /* BottomSheetDetentionDelegate.swift in Sources */,
 				C078FD652861A1DA0008FC6E /* ProgressDefaultAnimation.swift in Sources */,
 				C089D94B2A0B1AC300B6400C /* BottomSheetDimmingView.swift in Sources */,
+				0E09000430DE8B7100905900 /* IdentifiedScreen.swift in Sources */,
 				C0F9A45625FD5B5B00DAE060 /* ScreenKey.swift in Sources */,
 				C0A7286D27996E48000BFBF9 /* NotificationDeeplink.swift in Sources */,
 				C0238ECA27A40F6C00148E91 /* DictionaryKeyDecodingStrategy.swift in Sources */,
@@ -2916,6 +2937,8 @@
 				C0A728D9279ADC4B000BFBF9 /* DictionaryDecoderTesting.swift in Sources */,
 				C0D5799F27A1B44000084220 /* URLQueryDecoderTesting.swift in Sources */,
 				C0A728D8279ADC4B000BFBF9 /* DictionaryDecoderTests.swift in Sources */,
+				0E09000230DE8B7100905900 /* IdentifiedScreenTests.swift in Sources */,
+				0E08FFF930DE8B7100905900 /* ScreenKeyTests.swift in Sources */,
 				C0A728D7279ADC4B000BFBF9 /* DictionaryDecoderStrategiesTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -3077,6 +3100,7 @@
 				C0238ECB27A40F6C00148E91 /* DictionaryKeyDecodingStrategy.swift in Sources */,
 				C0A7287B279A7853000BFBF9 /* Deeplink.swift in Sources */,
 				C089D9522A0B1AC300B6400C /* BottomSheetDismissingInteraction.swift in Sources */,
+				0E09000530DE8B7100905900 /* IdentifiedScreen.swift in Sources */,
 				C0F9A45725FD5B5B00DAE060 /* ScreenKey.swift in Sources */,
 				C078FD7C2861A1DA0008FC6E /* HUDAnimation.swift in Sources */,
 				C06B5825262C625A00BE4762 /* AnyScreen.swift in Sources */,
@@ -3233,6 +3257,8 @@
 				C0A728D6279ADC4A000BFBF9 /* DictionaryDecoderTesting.swift in Sources */,
 				C0D579A027A1B44100084220 /* URLQueryDecoderTesting.swift in Sources */,
 				C0A728D5279ADC4A000BFBF9 /* DictionaryDecoderTests.swift in Sources */,
+				0E09000130DE8B7100905900 /* IdentifiedScreenTests.swift in Sources */,
+				0E08FFF830DE8B7100905900 /* ScreenKeyTests.swift in Sources */,
 				C0A728D4279ADC4A000BFBF9 /* DictionaryDecoderStrategiesTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
